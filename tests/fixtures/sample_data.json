@@ -1,0 +1,18 @@
+{
+  "valueRanges": [
+    {
+      "range": "Sheet1!A1:Z1000",
+      "values": [
+        ["Header1", "Header2"],
+        ["Data1", "Data2"]
+      ]
+    },
+    {
+      "range": "Sheet2!A1:Z1000",
+      "values": [
+        ["Header3", "Header4"],
+        ["Data3", "Data4"]
+      ]
+    }
+  ]
+}

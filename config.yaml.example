@@ -1,0 +1,11 @@
+# Mappings from Google Sheet names to Wiki page titles
+sheets_to_pages:
+  - sheet_name: "Name google sheet"
+    page_title: "Module:PageName"
+    range: "A1:Z1000"
+  - sheet_name: "Name google sheet"
+    page_title: "Module:PageName"
+    range: "A1:Z1000"
+  - sheet_name: "Name google sheet"
+    page_title: "Module:PageName"
+    range: "A1:Z1000"
